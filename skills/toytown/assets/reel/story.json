@@ -1,0 +1,42 @@
+{
+ "title": "The Town That Banned Mondays",
+ "language": "en",
+ "language_name": "English",
+ "accent": "Natural, clear English",
+ "model": "flash",
+ "hero": "Leo",
+ "hero_is": "a cheerful young man of about 25 who lives in the town",
+ "seconds": 30,
+ "say_notes": "He is proud of his strange town and says the last sentence with a happy sigh.",
+ "voices": {
+  "Leo": "Puck",
+  "Mayor": "Algenib",
+  "Baker": "Kore"
+ },
+ "draft_voices": {
+  "Leo": ["en-US-AndrewNeural", "+10%", "+4Hz"],
+  "Mayor": ["en-GB-RyanNeural", "+4%", "-18Hz"],
+  "Baker": ["en-US-JennyNeural", "+4%", "-4Hz"]
+ },
+ "cast": {
+  "Mayor": "is a pompous mayor of about 60, loud and proud, a deep voice",
+  "Baker": "is a sharp, practical baker of about 45, dry and unimpressed"
+ },
+ "brand_name": "Toy Town",
+ "brand_latin": [],
+ "brand_key": "",
+ "brand_bad": "",
+ "aliases": {},
+ "merge": {},
+ "lines": [
+  {"who": "Leo", "say": "In this town, Mondays are illegal.", "cap": "In this town, Mondays are illegal."},
+  {"who": "Leo", "say": "Every Sunday night, we push the clock straight to Tuesday.", "cap": "Every Sunday night, we push the clock straight to Tuesday."},
+  {"who": "Mayor", "say": "No Mondays! Not on my watch!", "cap": "No Mondays! Not on my watch!"},
+  {"who": "Leo", "say": "It was perfect. Until the baker did the math.", "cap": "It was perfect. Until the baker did the math."},
+  {"who": "Baker", "say": "Nobody bakes on Monday. So what do we eat on Tuesday?", "cap": "Nobody bakes on Monday. So what do we eat on Tuesday?"},
+  {"who": "Leo", "say": "Good question. One croissant. Four hundred people.", "cap": "Good question. One croissant. Four hundred people."},
+  {"who": "Leo", "say": "So the mayor made a new law.", "cap": "So the mayor made a new law."},
+  {"who": "Mayor", "say": "Fine! Monday is back. But we call it Second Sunday!", "cap": "Fine! Monday is back. But we call it Second Sunday!"},
+  {"who": "Leo", "say": "And that is why this town never gets anything done.", "cap": "And that is why this town never gets anything done."}
+ ]
+}

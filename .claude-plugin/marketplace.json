@@ -1,0 +1,12 @@
+{
+  "name": "toytown-reels",
+  "owner": {"name": "vanshsharma69", "url": "https://github.com/vanshsharma69"},
+  "description": "Toy Town: 3D story reels made by Claude",
+  "plugins": [
+    {
+      "name": "toytown",
+      "source": "./",
+      "description": "Makes 3D toy-town story reels (9:16) from an idea to a finished mp4."
+    }
+  ]
+}

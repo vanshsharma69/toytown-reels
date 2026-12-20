@@ -1,0 +1,9 @@
+{
+  "name": "toytown",
+  "version": "1.1.0",
+  "description": "Makes 3D toy-town story reels (9:16) from an idea: script, character voices, three.js scenes, captions, sound and a finished mp4.",
+  "author": {"name": "vanshsharma69", "url": "https://github.com/vanshsharma69"},
+  "repository": "https://github.com/vanshsharma69/toytown-reels",
+  "license": "MIT",
+  "keywords": ["video", "reels", "shorts", "3d", "threejs", "remotion", "voice-over", "storytelling"]
+}
